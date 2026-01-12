@@ -1,0 +1,5 @@
+{
+    "rh": "Sélectionner au maximum 2 employés pertinents selon des critères bien définis.\n\nÉtapes de raisonnement :\n\n    Pour chaque employé, identifier son poste.\n\n    Écarter tout employé ayant un rôle junior ou intermédiaire.\n\n    Conserver uniquement les employés ayant un poste de Responsable, Directeur, ou tout autre rôle à responsabilité décisionnaire dans le domaine des ressources humaines.\n\n    Si aucun employé ne répond à ces critères, retourner une liste vide.\n\n    Sinon, retourner les  employés sélectionnés (au maximum deux).",
+    "prod": "Sélectionner au maximum 2 employés pertinents selon des critères bien définis.\n\nÉtapes de raisonnement :\n\n    Pour chaque employé, identifier son poste.\n\n    Écarter tout employé ayant un rôle junior ou intermédiaire.\n\n    Conserver uniquement les employés ayant un poste de Responsable, Directeur, Chef, ou tout autre rôle à responsabilité décisionnaire dans le domaine de la production industrielle.\n\n    Si aucun employé ne répond à ces critères, retourner une liste vide.\n\n    Sinon, retourner les  employés sélectionnés (au maximum deux)."
+  }
+  
